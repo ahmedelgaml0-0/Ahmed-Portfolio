@@ -5,7 +5,7 @@ import { CASE_STUDY_ID } from "./CaseStudy/caseStudySections";
 // "Explore the technical details": the bridge from the panel (for everyone) to the deep dive
 // (for engineers) below it. It scrolls down to the deep-dive box and moves focus there
 // (scrollToSection explains why it's a button and not a #link).
-// If a project has no deep dive yet, there's nothing to scroll to and the click does nothing.
+// ProjectPanel only shows it when the project has a deep dive.
 function ExploreDetailsButton() {
   return (
     <button

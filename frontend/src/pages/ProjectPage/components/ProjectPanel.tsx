@@ -50,7 +50,8 @@ function ProjectPanel({ project, number }: ProjectPanelProps) {
         </div>
       </div>
 
-      <ExploreDetailsButton />
+      {/* No deep dive yet = nothing to scroll to, so no button */}
+      {project.caseStudy && <ExploreDetailsButton />}
     </article>
   );
 }

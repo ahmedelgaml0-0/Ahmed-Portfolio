@@ -129,8 +129,79 @@ const diraya: Project = {
   caseStudy: dirayaCaseStudy,
 };
 
+// Only what's built is claimed: circles, stories, live chat and the check-in's backend are planned.
+// The home screen is real UI with mock data until those endpoints exist.
+const sanad: Project = {
+  slug: "sanad",
+  name: "Sanad",
+  tagline: "Peer-support community",
+  role: "Solo project",
+  summary:
+    "A calm peer-support community for people living with chronic conditions: share your story, find people who understand, and get through the hard days together.",
+  // TODO(Ahmed): check this is your real reason for building it, in your words
+  problem:
+    "Living with a chronic condition can be lonely: friends mean well but don’t quite get it, and most health spaces online are about symptoms and treatments. Sanad is for the other part: being understood by people who live it too. Emotional support only, never medical advice.",
+  features: [
+    "Go by a pen name: your real name can stay private",
+    "Try it in one click: a temporary demo account, removed after 24 hours",
+    "Sign in with Google or email, and reset a forgotten password by email",
+    "A calm home: a private daily check-in, stories from your circles, circles to join",
+  ],
+  highlights: ["Google sign-in with PKCE", "Revocable sessions in httpOnly cookies", "Arabic-ready, right-to-left layouts"],
+  stack: ["Next.js", "React", "TypeScript", "Node.js", "Express", "MongoDB"],
+  status: "in-development",
+  // Taken from the running app: 1440×900 at 2×, saved as 1600×1000 (16:10, the frames' shape).
+  // Sanad has one theme, so the card uses the same images as the page (no `card` versions).
+  screenshots: [
+    {
+      src: "/projects/sanad/landing.webp",
+      alt: "Sanad's landing page: “You’re not alone on this journey.”, with Join the community and Try the demo buttons beside a watercolour illustration",
+      caption: "Landing page",
+    },
+    {
+      src: "/projects/sanad/home.webp",
+      alt: "The signed-in home: a greeting, a private mood check-in, stories from your circles, and circles to discover, beside an icon sidebar",
+      caption: "Home",
+    },
+    {
+      src: "/projects/sanad/signin.webp",
+      alt: "The sign-in page: Continue with Google, email and password, and Try the demo, beside an illustration of two friends",
+      caption: "Sign in",
+    },
+    {
+      src: "/projects/sanad/stories.webp",
+      alt: "Story cards from the landing page, each with “I relate” and “Sending support” reactions",
+      caption: "Stories",
+    },
+    {
+      src: "/projects/sanad/circles.webp",
+      alt: "Community cards: Chronic Pain, Crohn’s & IBD and Mental Wellbeing, with member and online counts",
+      caption: "Communities",
+    },
+    {
+      src: "/projects/sanad/safety.webp",
+      alt: "The safety section: go by a pen name, experience not prescriptions, report and block, you control visibility",
+      caption: "Built with care",
+    },
+    {
+      src: "/projects/sanad/signup.webp",
+      alt: "The sign-up page: a pen name, email and a password of at least 12 characters",
+      caption: "Sign up with a pen name",
+    },
+    {
+      src: "/projects/sanad/phones.webp",
+      alt: "Three screens on a phone: the landing page, the home with its bottom tab bar, and sign-in",
+      caption: "On a phone",
+    },
+  ],
+  links: {
+    // demo: "https://...",   (once it's deployed)
+    repo: "https://github.com/ahmed-sami9/Sanad",
+  },
+};
+
 // Order = display order. Put the strongest project first.
-export const projects: Project[] = [diraya];
+export const projects: Project[] = [diraya, sanad];
 
 // The one place that knows the project page's URL shape.
 export const projectPath = (slug: string) => `/projects/${slug}`;

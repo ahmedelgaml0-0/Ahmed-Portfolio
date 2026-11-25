@@ -31,6 +31,7 @@ Its job is to get him hired. It is a feeling and a shape, not a complex app.
 - Compare before vs after (same screen sizes) for layout changes, not just "it works": a change can be correct and still barely visible.
 - Diraya screenshots are real (taken 3 Nov 2026 from the demo account, light theme, 1440×900 at 2×, saved as 1600×1000 WebP to fit the 16:10 frames). Retake them when Diraya's screens change.
 - Every claim about Diraya must match its code (C:\dev\Diraya, read-only: never change anything there).
+- Sanad (project 02, C:\dev\Sanad, read-only too) was added on 25 Nov 2026 from its `feat/auth` branch. Claim only what's built: landing page, auth (email/password, Google with PKCE, one-click demo, password reset) and the signed-in home (real UI, mock data). Circles, stories, live chat and the check-in backend are planned, not built. Its screenshots were taken 25 Nov 2026 from the running app (1440×900 at 2× → 1600×1000 WebP; phones = three 390px screens on a cream backdrop). One theme, so no `card` versions. No case study yet, so its page has no "Explore the technical details" button (ProjectPanel shows it only when `caseStudy` exists). Retake the screenshots and update features/highlights as Sanad grows.
 - Keep sessions short: one task per chat. This file is the shared memory between chats, so record new decisions here.
 
 ## Structure (frontend/src)
@@ -133,7 +134,7 @@ Be direct. Say when there is a better way. Do not just agree.
 ## Before launch (placeholders that must not go public)
 
 - "Live demo": always shown on the project page (Ahmed's call, 13 Nov 2026). Until `links.demo` is set in `data/projects.ts` it's a disabled button ("Demo coming soon" on hover); set the URL (and `demoNote`) once Diraya is deployed and it becomes a real link.
-- `data/projects.ts`: one card, Diraya (the placeholder copy was removed on 12 Nov 2026; a duplicate on a live site reads as a mistake). Add Circles when it is real. Diraya's problem text (check it's in Ahmed's words). Diraya's tagline, summary and first feature were reworded on 3 Nov 2026 (no student interface exists): "Platform for private tutors", and the parent reports (WhatsApp text + PDF) replaced "separate teacher and student dashboards". The Diraya repo (github.com/ahmed-sami9/Diraya) must be public.
+- `data/projects.ts`: two cards, Diraya and Sanad (the placeholder copy was removed on 12 Nov 2026; Sanad added 25 Nov 2026). Sanad's problem text (TODO: check it's in Ahmed's words). Sanad's GitHub default branch (`main`) only has the landing page until `feat/auth` is merged. Diraya's problem text (check it's in Ahmed's words). Diraya's tagline, summary and first feature were reworded on 3 Nov 2026 (no student interface exists): "Platform for private tutors", and the parent reports (WhatsApp text + PDF) replaced "separate teacher and student dashboards". The Diraya repo (github.com/ahmed-sami9/Diraya) must be public.
 - `data/caseStudies/diraya.ts`: re-check against the Diraya code if Diraya changed since it was written
 - Resume: add `public/resume.pdf`, then set `profile.links.resume` to "/resume.pdf" (all resume links appear by themselves)
 - Name consistency: the site says Ahmed Elgaml; LinkedIn's shown name and custom URL should match
