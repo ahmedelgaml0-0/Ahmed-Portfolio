@@ -38,7 +38,7 @@ export const contact: {
   links: [
     { icon: "download", label: "Download CV", detail: "PDF · one page", href: profile.links.resume, download: true },
     { icon: "linkedin", label: "LinkedIn", detail: "Connect with me", href: "https://www.linkedin.com/in/ahmed-samy-8b8448239/" },
-    { icon: "github", label: "GitHub", detail: "@ahmed-sami9", href: profile.links.github },
+    { icon: "github", label: "GitHub", detail: "@ahmedelgaml0-0", href: profile.links.github },
     // wa.me needs the international number: Egypt is +20, and the leading 0 drops
     { icon: "whatsapp", label: "WhatsApp", detail: "For quick messages", href: "https://wa.me/201043178494" },
   ],

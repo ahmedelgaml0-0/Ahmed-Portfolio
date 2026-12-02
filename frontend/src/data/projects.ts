@@ -72,7 +72,7 @@ const diraya: Project = {
   // Shown on the card as the "why click" line: keep each to a few words
   highlights: ["Raw SQL on PostgreSQL, no ORM", "Server-side sessions + Google sign-in", "Layered Express API"],
   stack: ["React", "TypeScript", "Node.js", "Express", "PostgreSQL"],
-  status: "in-development",
+  status: "live", // deployed with a working demo; "live" = anyone can try it, not "finished"
   // Taken from the demo account: 1440×900 at 2×, saved as 1600×1000 (16:10, the frames' shape).
   // The card shows the first three as light + dark pairs (`card`); the page shows every screen
   // full size, alternating light and dark.
@@ -122,9 +122,9 @@ const diraya: Project = {
     },
   ],
   links: {
-    // demo: "https://...",   (once it's deployed: "Live demo" becomes a real link)
-    // demoNote: "You get your own sandbox account with sample data. No sign-up.",
-    repo: "https://github.com/ahmed-sami9/Diraya", // must be public before launch
+    demo: "https://diraya.ahmedelgaml.com",
+    demoNote: "You get your own sandbox account with sample data. No sign-up.",
+    repo: "https://github.com/ahmedelgaml0-0/Diraya",
   },
   caseStudy: dirayaCaseStudy,
 };
@@ -195,8 +195,8 @@ const sanad: Project = {
     },
   ],
   links: {
-    // demo: "https://...",   (once it's deployed)
-    repo: "https://github.com/ahmed-sami9/Sanad",
+    // demo: "https://sanad.ahmedelgaml.com",   (uncomment once it's live)
+    repo: "https://github.com/ahmedelgaml0-0/Sanad",
   },
 };
 

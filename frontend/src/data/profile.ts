@@ -16,9 +16,9 @@ export const profile = {
     height: 1000,
   },
   links: {
-    github: "https://github.com/ahmed-sami9",
+    github: "https://github.com/ahmedelgaml0-0",
     // null hides every resume link (navbar, menu, Contact). Add resume.pdf to /public, then set "/resume.pdf".
     resume: null as string | null,
-    source: "https://github.com/ahmed-sami9/Ahmed-Portfolio", // this site's own code, linked from the footer
+    source: "https://github.com/ahmedelgaml0-0/Ahmed-Portfolio", // this site's own code, linked from the footer
   },
 } as const;
